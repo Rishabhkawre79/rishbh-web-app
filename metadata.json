@@ -1,0 +1,7 @@
+{
+  "name": "EduConnect: Student Professional Network",
+  "description": "A professional networking and real-time chatting platform for students to connect, share insights, and collaborate using Gemini AI for profile optimization and message drafting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
